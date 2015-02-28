@@ -31,6 +31,13 @@ Users of openSUSE can use `zypper` as a tool to get the RPM packages.
 
 For versions other than 13.1 the URL to the devel:tools:scm repository needs to be adjusted.
 
+Installing on Gentoo Linux
+--------------------------
+
+Users of Gentoo may install git-flow using Portage:
+
+    $ emerge --ask git-flow 
+
 Other Linuxes
 -------------
 Under other Linuxes, the easiest way to install git-flow is using Rick Osborne's
