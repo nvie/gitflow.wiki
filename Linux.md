@@ -20,8 +20,8 @@ Users of Fedora can use yum as a tool to get RPM packages.
 
     $ yum install gitflow
 
-Ps.: Tested on Fedora 17, 18 and 19.
-Pss.: For CentOS/Redhat, you can find this RPM using the EPEL repo
+> NOTE: Tested on Fedora 17, 18 and 19.
+> Also For CentOS/Redhat, you can find this RPM using the EPEL repo.
 
 Installing on openSUSE
 ----------------------
