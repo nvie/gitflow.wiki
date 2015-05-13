@@ -88,6 +88,7 @@ Start new release named _\<version>_
 
 **-n** don't tag this release
 
+**-S** squash release during merge
 
 Finish release _\<version>_
 
