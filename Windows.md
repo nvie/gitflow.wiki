@@ -12,6 +12,13 @@ during installation). Then simply run this command from a Cygwin shell in your `
 
 	$ wget -q -O - --no-check-certificate https://github.com/nvie/gitflow/raw/develop/contrib/gitflow-installer.sh | bash
 
+If you are on a restricted user account, you can switch the installation location with the INSTALL_PREFIX environment variable:
+
+        $ export INSTALL_PREFIX=$USERPROFILE/bin
+        # Run wget command above
+
+Of course, the location you install to should be in `$PATH`
+
 If you get the error "flags: FATAL unable to determine getopt version" error after 
 
 	$ git flow init
