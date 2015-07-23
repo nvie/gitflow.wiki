@@ -55,7 +55,7 @@ GitHub for Windows uses a portable installation of MSysGit for its shell. You'll
 
 Navigate to the GitHub directory under the OS's "Local Application Data" directory. On Windows 7, it is located at: "%LOCALAPPDATA%\GitHub\Portab~1".
 
-Once you have the location, use it to perform the following (refer to the above MSysGet instructions above for more details):
+Once you have the location, use it to perform the following (refer to the above MSysGit instructions above for more details):
 
 Copy `getopt.exe`, `libintl3.dll` and `libiconv2.dll` to the `bin` directory directly under the location found above. In Windows 7, you would copy the files to: `"%LOCALAPPDATA%\GitHub\Portab~1\bin"`.
 
