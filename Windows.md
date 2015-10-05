@@ -39,6 +39,10 @@ Clone the git-flow sources from GitHub:
 	$ git clone --recursive git://github.com/nvie/gitflow.git
 	$ cd gitflow
 
+NB. if you have to access Git over https, run this command to automatically convert the Git url (including for the submodule).
+
+	$ git config --global url."https://github".insteadOf git://github
+
 Run the `msysgit-install` script from a command-line prompt (you may have to
 run it with "Full Administrator" rights if you installed msysgit with its
 installer, and ensure you're running from a Windows command prompt, not MINGW):
