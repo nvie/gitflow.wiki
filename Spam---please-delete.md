@@ -1,1 +1,0 @@
-This page was previously spam. I cannot delete it, so am clearing out the text. Please delete.
