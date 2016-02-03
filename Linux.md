@@ -1,13 +1,19 @@
 Installing on Ubuntu or Debian
 ------------------------------
-Users of Debian-based Linuxes testing and unstable can use the apt-get tool to
+**Since Sat, 28 Dec 2013 12:45:13 +0100 Debian switched versions. The nvie version is no longer installed.**
+
+From the Debian Changelog:
+
+* New upstream release, moving to Peter van der Does' version.
+
+<del>Users of Debian-based Linuxes testing and unstable can use the apt-get tool to
 install gitflow from the Debian repository:
 
     $ apt-get install git-flow
 
 For Debian stable, one can either use the git flow installer, or the Debian package
 from unstable (it works just fine on stable too).
-
+</del>
 Installing on Archlinux
 ------------------------------
 Users of Archlinux can use packer as a tool to get AUR packages.
