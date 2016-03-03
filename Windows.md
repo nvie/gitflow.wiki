@@ -44,14 +44,33 @@ NB. if you have to access Git over https, run this command to automatically conv
 	$ git config --global url."https://github".insteadOf git://github
 
 Run the `msysgit-install` script from a command-line prompt (you may have to
-run it with "Full Administrator" rights if you installed msysgit with its
+run it with **Full Administrator** rights if you installed msysgit with its
 installer, and ensure you're running from a Windows command prompt, not MINGW):
 
-	C:\gitflow> contrib\msysgit-install.cmd
+	C:\gitflow> contrib\msysgit-install.cmd "[path to git installed folder]"
+
+Here, **[path to git installed folder]** is the path where git has been installed e.g. *C:\Program Files (x86)\Git\bin*
 
 In Git bash create a symbolic link for git-flow so that you can actually use the `$ git flow` command from any location.
 
-	$ ln -s /C/gitflow/git-flow git-flow
+	$ ln -s "/C/Program Files (x86)/Git/bin/git-flow" git-flow
+
+If the path contains the spaces then enclose them into double quotes. **/C/Program Files (x86)/Git/bin/git-flow** is the path where git has been installed. e.g. **C:\Program Files (x86)\Git\bin** becomes **/C/Program Files (x86)/Git/bin/git-flow**
+
+####Test it####
+
+        $ git flow help
+          usage: git flow <subcommand>
+
+          Available subcommands are:
+              init      Initialize a new git repo with support for the branching model.
+              feature   Manage your feature branches.
+              release   Manage your release branches.
+              hotfix    Manage your hotfix branches.
+              support   Manage your support branches.
+              version   Shows version information.
+
+          Try 'git flow <subcommand> help' for details. 
 
 ##GitHub for Windows##
 
