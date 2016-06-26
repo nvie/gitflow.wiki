@@ -45,6 +45,13 @@ Users of Gentoo may install git-flow using Portage:
 
     $ emerge --ask git-flow 
 
+Installing on FreeBSD
+--------------------------
+
+Users of FreeBSD may install git-flow using pkg:
+
+    $ pkg install gitflow 
+
 Other Linuxes
 -------------
 Under other Linuxes, the easiest way to install git-flow is using Rick Osborne's
