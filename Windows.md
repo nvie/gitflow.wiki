@@ -49,7 +49,7 @@ installer, and ensure you're running from a Windows command prompt, not MINGW):
 
 	C:\gitflow> contrib\msysgit-install.cmd "[path to git installed folder]"
 
-Here, **[path to git installed folder]** is the path where git has been installed e.g. *C:\Program Files (x86)\Git\bin*
+Here, **[path to git installed folder]** is the path where git has been installed e.g. *C:\Program Files (x86)\Git*
 
 In Git bash create a symbolic link for git-flow so that you can actually use the `$ git flow` command from any location.
 
