@@ -1,10 +1,10 @@
-#Installing on Windows#
+# Installing on Windows
 This page outlines the installation of the gitflow scripts on the three major distributions of git. Please follow the directions for your git distribution.
 
 For Windows users, [Git for Windows](https://git-for-windows.github.io/) is a good
 starting place for installing git.
 
-##Cygwin##
+## Cygwin
 
 For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](http://www.cygwin.com/)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
@@ -30,7 +30,7 @@ If you get something like "$'\r': command not found" then it's a problem with yo
 	$  sed -i 's/\n\r/\n/mg' /usr/local/bin/git-flow*
 	$  sed -i 's/\n\r/\n/mg' /usr/local/bin/gitflow-*
 
-##Git for Windows (previously MSysGit)##
+## Git for Windows (previously MSysGit)
 
 Download and install `getopt.exe` from the [util-linux package](http://gnuwin32.sourceforge.net/packages/util-linux-ng.htm) into `C:\Program Files\Git\bin`. (Only `getopt.exe`, the others util-linux files are not used). Also install `libintl3.dll` and `libiconv2.dll` from the Dependencies packages ([libintl](http://gnuwin32.sourceforge.net/packages/libintl.htm) and [libiconv](http://gnuwin32.sourceforge.net/packages/libiconv.htm)), into the same directory. 
 
@@ -57,7 +57,7 @@ In Git bash create a symbolic link for git-flow so that you can actually use the
 
 If the path contains the spaces then enclose them into double quotes. **/C/Program Files (x86)/Git/bin/git-flow** is the path where git has been installed. e.g. **C:\Program Files (x86)\Git\bin** becomes **/C/Program Files (x86)/Git/bin/git-flow**
 
-####Test it####
+#### Test it
 
         $ git flow help
           usage: git flow <subcommand>
@@ -72,7 +72,7 @@ If the path contains the spaces then enclose them into double quotes. **/C/Progr
 
           Try 'git flow <subcommand> help' for details. 
 
-##GitHub for Windows##
+## GitHub for Windows
 
 GitHub for Windows uses a portable installation of MSysGit for its shell. You'll need to follow the above instructions for MSysGit, except for two differences, both of which rely on the install location for GHfW's MSysGit install location. To find that location:
 
