@@ -6,3 +6,4 @@
 * `gitflow.prefix.support` The prefix for **support** branches. Default: `support/`.
 * `gitflow.prefix.versiontag` The prefix for **version tags**. Default: _empty_.
 * `gitflow.origin` The name of the remote treated as **origin**. Default: `origin`.
+* `gitflow.feature.start.fetch` Always fetch from $ORIGIN before certain operations. Default: `false`
