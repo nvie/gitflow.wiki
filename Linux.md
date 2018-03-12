@@ -23,11 +23,10 @@ Users of Archlinux can use packer as a tool to get AUR packages.
 
 Installing on Fedora
 ------------------------------
-Users of Fedora can use yum as a tool to get RPM packages.
+Users of Fedora 26 & 27 (or later) can use dnf as a tool to get RPM packages.
 
-    $ yum install gitflow
+    $ sudo dnf install gitflow
 
-> NOTE: Tested on Fedora 17, 18 and 19.
 > Also For CentOS/Redhat, you can find this RPM using the EPEL repo.
 
 Installing on openSUSE
