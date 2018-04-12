@@ -19,7 +19,7 @@ Installing on Archlinux
 ------------------------------
 Users of Archlinux can use packer as a tool to get AUR packages.
 
-    $ yaourt -S gitflow-git
+    $ yaourt -S gitflow-avh
 
 Installing on Fedora
 ------------------------------
