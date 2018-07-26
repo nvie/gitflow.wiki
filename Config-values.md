@@ -1,3 +1,11 @@
+**Usage**
+
+```
+git config [key] [value]
+```
+
+**Availlable keys**
+
 * `gitflow.branch.master` The name of the branch treated as **master**. Default: `master`.
 * `gitflow.branch.develop` The name of the branch treated as **develop**. Default: `develop`.
 * `gitflow.prefix.feature` The prefix for **feature** branches. Default: `feature/`.
