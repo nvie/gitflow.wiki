@@ -148,3 +148,8 @@ If you always want to fetch from $ORIGIN before certain operations, for example 
 `$ git config gitflow.feature.start.fetch true`
 
 This can still be overridden on the command line by supplying the **--nofetch** argument.
+
+### Prevent hotfixes from automatically creating tag
+If you want to have the default be not to tag you can set this config:
+
+`$ git config gitflow.hotfix.finish.notag true`
