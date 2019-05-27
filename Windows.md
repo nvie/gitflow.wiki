@@ -30,6 +30,11 @@ If you get something like "$'\r': command not found" then it's a problem with yo
 	$  sed -i 's/\n\r/\n/mg' /usr/local/bin/git-flow*
 	$  sed -i 's/\n\r/\n/mg' /usr/local/bin/gitflow-*
 
+If the above doesn't work for you (as it didn't in my case), you can use the command `dos2unix` (can be installed via Cygwin setup):
+
+    $ dos2unix /usr/local/bin/git-flow*
+    $ dos2unix /usr/local/bin/gitflow-*
+
 ## Git for Windows (previously MSysGit)
 
 Download and install `getopt.exe` from the [util-linux package](http://gnuwin32.sourceforge.net/packages/util-linux-ng.htm) into `C:\Program Files\Git\bin`. (Only `getopt.exe`, the others util-linux files are not used). Also install `libintl3.dll` and `libiconv2.dll` from the Dependencies packages ([libintl](http://gnuwin32.sourceforge.net/packages/libintl.htm) and [libiconv](http://gnuwin32.sourceforge.net/packages/libiconv.htm)), into the same directory. 
