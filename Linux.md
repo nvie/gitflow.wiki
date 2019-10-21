@@ -21,6 +21,10 @@ Users of Archlinux can use packer as a tool to get AUR packages.
 
     $ yaourt -S gitflow-avh
 
+Or
+
+    $ yay -S gitflow-avh
+
 Installing on Fedora
 ------------------------------
 Users of Fedora 26 & 27 (or later) can use dnf as a tool to get RPM packages.
