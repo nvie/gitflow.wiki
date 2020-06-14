@@ -1,4 +1,4 @@
-Installing git-flow
+* Installing git-flow
 -------------------
 
 Choose your platform:
