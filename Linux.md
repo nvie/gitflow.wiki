@@ -17,11 +17,7 @@ from unstable (it works just fine on stable too).
 
 Installing on Archlinux
 ------------------------------
-Users of Archlinux can use packer as a tool to get AUR packages.
-
-    $ yaourt -S gitflow-avh
-
-Or
+Users of Archlinux can use yay as a tool to get AUR packages.
 
     $ yay -S gitflow-avh
 
