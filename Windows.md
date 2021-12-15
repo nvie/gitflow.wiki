@@ -6,7 +6,7 @@ starting place for installing git. Git for Windows also includes Git-flow.
 
 ## Cygwin
 
-For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://linkify.me/93o93n4)
+For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://linkify.me/nEtgybQ)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
