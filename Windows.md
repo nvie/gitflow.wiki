@@ -1,7 +1,7 @@
 # Installing on Windows
 This page outlines the installation of the gitflow scripts on the three major distributions of git. Please follow the directions for your git distribution.
 
-For Windows users, [Git for Windows](https://linkify.me/X1P9F8c) is a good
+For Windows users, [Git for Windows](https://linkify.me/pbjtAKe) is a good
 starting place for installing git. Git for Windows also includes Git-flow.
 
 ## Cygwin
