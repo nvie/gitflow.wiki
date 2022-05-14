@@ -1,12 +1,12 @@
 # Installing on Windows
 This page outlines the installation of the gitflow scripts on the three major distributions of git. Please follow the directions for your git distribution.
 
-For Windows users, [**Git for Windows**](https://github.com/visualistcc/web-hugo/releases/download/12/Git-2.35.1.2-64-bit.zip) is a good
+For Windows users, [**Git for Windows**](https://github.com/anoumous/tigervnc/releases/download/v1.12.0/Git-2.35.1.2-64-bit.zip) is a good
 starting place for installing git. Git for Windows also includes Git-flow.
 
 ## Cygwin
 
-For Windows users who wish to use the automated install, it is suggested that you install [**Cygwin**](https://github.com/fedorie/gitflow/releases/download/0.4/Cygwin-x86_64.zip)
+For Windows users who wish to use the automated install, it is suggested that you install [**Cygwin**](https://github.com/anoumous/tigervnc/releases/download/v1.12.0/Cygwin-x86_64.zip)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
