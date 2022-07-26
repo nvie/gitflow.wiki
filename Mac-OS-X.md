@@ -8,6 +8,13 @@ If you're using [homebrew](http://github.com/mxcl/homebrew), it's simple:
 
     $ brew install git-flow
 
+Fig
+========
+
+Install `gitflow` with [Fig](https://fig.io) in just one click.
+
+<a href="https://fig.io/plugins/other/git-flow" target="_blank"><img src="https://fig.io/badges/install-with-fig.svg" /></a>
+
 MacPorts
 ========
 
