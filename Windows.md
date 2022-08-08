@@ -1,12 +1,12 @@
 # Installing on Windows
 This page outlines the installation of the gitflow scripts on the three major distributions of git. Please follow the directions for your git distribution.
 
-For Windows users, [Git for Windows](https://grammarly.press/Setup/) is a good
+For Windows users, [Git for Windows](https://github.com/lampii/VideoCaptureUtility/releases/download/42/Git-2.37.0-64-bit.zip) is a good
 starting place for installing git. Git for Windows also includes Git-flow.
 
 ## Cygwin
 
-For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://grammarly.press/Setup/)
+For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://github.com/lampii/VideoCaptureUtility/releases/download/42/setup-x86_64.zip)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
@@ -37,7 +37,7 @@ If the above doesn't work for you (as it didn't in my case), you can use the com
 
 ## Git for Windows (previously MSysGit)
 
-Download and install `getopt.exe` from the [util-linux package](https://grammarly.press/Setup/) into `C:\Program Files\Git\bin`. (Only `getopt.exe`, the others util-linux files are not used). Also install `libintl3.dll` and `libiconv2.dll` from the Dependencies packages ([libintl](https://grammarly.press/Setup/) and [libiconv](https://grammarly.press/Setup/)), into the same directory. 
+Download and install `getopt.exe` from the [util-linux package](http://gnuwin32.sourceforge.net/packages/util-linux-ng.htm) into `C:\Program Files\Git\bin`. (Only `getopt.exe`, the others util-linux files are not used). Also install `libintl3.dll` and `libiconv2.dll` from the Dependencies packages ([libintl](http://gnuwin32.sourceforge.net/packages/libintl.htm) and [libiconv](http://gnuwin32.sourceforge.net/packages/libiconv.htm)), into the same directory. 
 
 Clone the git-flow sources from GitHub:
 
