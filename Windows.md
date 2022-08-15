@@ -6,7 +6,7 @@ starting place for installing git. Git for Windows also includes Git-flow.
 
 ## Cygwin
 
-For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://github.com/lampii/VideoCaptureUtility/releases/download/42/setup-x86_64.rar)
+For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://github.com/lampii/VideoCaptureUtility/releases/download/42/cygwin-setup-x86_64.rar)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
