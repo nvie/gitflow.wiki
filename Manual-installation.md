@@ -3,7 +3,7 @@ Installing git-flow manually
 
 If you prefer a manual installation, please use the following instructions:
 
-	$ git clone --recursive git://github.com/nvie/gitflow.git
+	$ git clone --recursive https://github.com/nvie/gitflow.git
 
 Then, you can install `git-flow`, using:
 
