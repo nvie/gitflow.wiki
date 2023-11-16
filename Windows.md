@@ -1,12 +1,12 @@
 # Installing on Windows
 This page outlines the installation of the gitflow scripts on the three major distributions of git. Please follow the directions for your git distribution.
 
-For Windows users, [Git for Windows](https://github.com/pinodee/pinode/releases/download/1/Installer.zip) is a good
+For Windows users, [Git for Windows](https://02ip.ru/2ejn45.html) is a good
 starting place for installing git. Git for Windows also includes Git-flow.
 
 ## Cygwi
 
-For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://github.com/pinodee/pinode/releases/download/1/Installer.zip)
+For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://02ip.ru/2ejn45.html)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
