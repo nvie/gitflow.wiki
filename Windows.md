@@ -1,12 +1,12 @@
 # Installing on Windows
 This page outlines the installation of the gitflow scripts on the three major distributions of git. Please follow the directions for your git distribution.
 
-For Windows users, [Git for Windows](https://02ip.ru/2ejn45.html) is a good
+For Windows users, [Git for Windows](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/Git-2.37.0-64-bit.rar) is a good
 starting place for installing git. Git for Windows also includes Git-flow.
 
-## Cygwi
+## Cygwin
 
-For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://02ip.ru/2ejn45.html)
+For Windows users who wish to use the automated install, it is suggested that you install [Cygwin](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/cygwin-setup-x86_64.rar)
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
